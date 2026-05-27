@@ -1,0 +1,26 @@
+{
+  "bottomRow": 23,
+  "dynamicBindingPathList": [
+    {
+      "key": "text"
+    }
+  ],
+  "dynamicTriggerPathList": [],
+  "fontSize": "PARAGRAPH",
+  "fontStyle": "BOLD",
+  "isLoading": false,
+  "isVisible": true,
+  "leftColumn": 0,
+  "parentColumnSpace": 18,
+  "parentId": "can_2a935b8361",
+  "parentRowSpace": 10,
+  "rightColumn": 60,
+  "text": "{{\"ยอดเบิกสุทธิ: \" + JSObject1.calculateFuelClaim(inpDistanceKm.text, inpFuelPrice.text, inpKmPerLiter.text, inpRatePerKm.text, selClaimMode.selectedOptionValue).totalClaim + \" บาท\"}}",
+  "textAlign": "LEFT",
+  "textColor": "#0F172A",
+  "topRow": 19,
+  "type": "TEXT_WIDGET",
+  "version": 1,
+  "widgetId": "txt_cd3d5bc0fe",
+  "widgetName": "txtNetClaim"
+}

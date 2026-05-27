@@ -1,0 +1,27 @@
+{
+  "bottomRow": 40,
+  "buttonStyle": "PRIMARY_BUTTON",
+  "dynamicBindingPathList": [],
+  "dynamicTriggerPathList": [
+    {
+      "key": "onClick"
+    }
+  ],
+  "isDefaultClickDisabled": true,
+  "isDisabled": false,
+  "isLoading": false,
+  "isVisible": true,
+  "leftColumn": 0,
+  "onClick": "{{JSObject1.saveClaim({employeeId: selEmployee.selectedOptionValue, claimDate: dpClaimDate.selectedDate, claimTime: new Date().toLocaleTimeString(\"th-TH\"), purpose: inpPurpose.text, projectName: inpProjectName.text, fromLocation: inpFrom.text, toLocation: inpTo.text, province: selProvince.selectedOptionValue, district: selDistrict.selectedOptionValue, subdistrict: selSubdistrict.selectedOptionValue, distanceKm: inpDistanceKm.text, fuelPrice: inpFuelPrice.text, kmPerLiter: inpKmPerLiter.text, ratePerKm: inpRatePerKm.text, claimMode: selClaimMode.selectedOptionValue, attachmentFileName: \"\", attachmentUrl: \"\", remark: \"\"})}}",
+  "parentColumnSpace": 18,
+  "parentId": "can_61824c5844",
+  "parentRowSpace": 10,
+  "recaptchaV2": false,
+  "rightColumn": 30,
+  "text": "บันทึกรายการเบิก",
+  "topRow": 35,
+  "type": "BUTTON_WIDGET",
+  "version": 1,
+  "widgetId": "btn_971273c4f0",
+  "widgetName": "btnSubmit"
+}

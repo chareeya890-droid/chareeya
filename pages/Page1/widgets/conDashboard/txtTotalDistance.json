@@ -1,0 +1,26 @@
+{
+  "bottomRow": 13,
+  "dynamicBindingPathList": [
+    {
+      "key": "text"
+    }
+  ],
+  "dynamicTriggerPathList": [],
+  "fontSize": "PARAGRAPH",
+  "fontStyle": "BOLD",
+  "isLoading": false,
+  "isVisible": true,
+  "leftColumn": 33,
+  "parentColumnSpace": 18,
+  "parentId": "can_ad48341eda",
+  "parentRowSpace": 10,
+  "rightColumn": 48,
+  "text": "{{\"ระยะทางรวม: \" + JSObject1.getDashboardSummary().totalDistance + \" กม.\"}}",
+  "textAlign": "LEFT",
+  "textColor": "#111827",
+  "topRow": 5,
+  "type": "TEXT_WIDGET",
+  "version": 1,
+  "widgetId": "txt_2b8beb4805",
+  "widgetName": "txtTotalDistance"
+}

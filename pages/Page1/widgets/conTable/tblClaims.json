@@ -1,0 +1,32 @@
+{
+  "bottomRow": 35,
+  "defaultSelectedRow": "0",
+  "derivedColumns": {},
+  "dynamicBindingPathList": [
+    {
+      "key": "tableData"
+    }
+  ],
+  "dynamicTriggerPathList": [],
+  "enableClientSideSearch": true,
+  "isLoading": false,
+  "isSortable": true,
+  "isVisible": true,
+  "isVisibleDownload": true,
+  "isVisibleFilters": true,
+  "isVisiblePagination": true,
+  "isVisibleSearch": true,
+  "leftColumn": 0,
+  "parentColumnSpace": 18,
+  "parentId": "can_6a90a7d8a2",
+  "parentRowSpace": 10,
+  "primaryColumns": {},
+  "rightColumn": 63,
+  "searchKey": "",
+  "tableData": "{{JSObject1.getClaimTableData()}}",
+  "topRow": 4,
+  "type": "TABLE_WIDGET",
+  "version": 3,
+  "widgetId": "tbl_e94365b5ac",
+  "widgetName": "tblClaims"
+}

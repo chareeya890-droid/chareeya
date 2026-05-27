@@ -1,0 +1,22 @@
+{
+  "bottomRow": 4,
+  "dynamicBindingPathList": [],
+  "dynamicTriggerPathList": [],
+  "fontSize": "HEADING",
+  "fontStyle": "BOLD",
+  "isLoading": false,
+  "isVisible": true,
+  "leftColumn": 0,
+  "parentColumnSpace": 18,
+  "parentId": "can_ad48341eda",
+  "parentRowSpace": 10,
+  "rightColumn": 58,
+  "text": "ระบบเบิกค่าน้ำมันพนักงาน | CHAREEYA DEVELOPMENT",
+  "textAlign": "LEFT",
+  "textColor": "#111827",
+  "topRow": 0,
+  "type": "TEXT_WIDGET",
+  "version": 1,
+  "widgetId": "txt_07072f0b56",
+  "widgetName": "txtTitle"
+}

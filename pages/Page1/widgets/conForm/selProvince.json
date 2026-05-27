@@ -1,0 +1,30 @@
+{
+  "bottomRow": 23,
+  "defaultOptionValue": "",
+  "dynamicBindingPathList": [
+    {
+      "key": "options"
+    }
+  ],
+  "dynamicTriggerPathList": [],
+  "isDisabled": false,
+  "isFilterable": true,
+  "isLoading": false,
+  "isRequired": false,
+  "isVisible": true,
+  "label": "จังหวัด",
+  "leftColumn": 0,
+  "onOptionChange": "",
+  "options": "{{JSObject1.getProvinceOptions()}}",
+  "parentColumnSpace": 18,
+  "parentId": "can_61824c5844",
+  "parentRowSpace": 10,
+  "placeholderText": "จังหวัด",
+  "rightColumn": 20,
+  "serverSideFiltering": false,
+  "topRow": 19,
+  "type": "SELECT_WIDGET",
+  "version": 1,
+  "widgetId": "sel_0f7cf8b8c5",
+  "widgetName": "selProvince"
+}

@@ -1,0 +1,22 @@
+{
+  "bottomRow": 3,
+  "dynamicBindingPathList": [],
+  "dynamicTriggerPathList": [],
+  "fontSize": "HEADING",
+  "fontStyle": "BOLD",
+  "isLoading": false,
+  "isVisible": true,
+  "leftColumn": 0,
+  "parentColumnSpace": 18,
+  "parentId": "can_2a935b8361",
+  "parentRowSpace": 10,
+  "rightColumn": 40,
+  "text": "ผลคำนวณ + GPS",
+  "textAlign": "LEFT",
+  "textColor": "#111827",
+  "topRow": 0,
+  "type": "TEXT_WIDGET",
+  "version": 1,
+  "widgetId": "txt_d1d6188e84",
+  "widgetName": "txtResultTitle"
+}

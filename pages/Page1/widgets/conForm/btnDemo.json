@@ -1,0 +1,27 @@
+{
+  "bottomRow": 40,
+  "buttonStyle": "SECONDARY_BUTTON",
+  "dynamicBindingPathList": [],
+  "dynamicTriggerPathList": [
+    {
+      "key": "onClick"
+    }
+  ],
+  "isDefaultClickDisabled": true,
+  "isDisabled": false,
+  "isLoading": false,
+  "isVisible": true,
+  "leftColumn": 46,
+  "onClick": "{{JSObject1.seedDemoData()}}",
+  "parentColumnSpace": 18,
+  "parentId": "can_61824c5844",
+  "parentRowSpace": 10,
+  "recaptchaV2": false,
+  "rightColumn": 60,
+  "text": "สร้างข้อมูลตัวอย่าง",
+  "topRow": 35,
+  "type": "BUTTON_WIDGET",
+  "version": 1,
+  "widgetId": "btn_9f45765d8f",
+  "widgetName": "btnDemo"
+}

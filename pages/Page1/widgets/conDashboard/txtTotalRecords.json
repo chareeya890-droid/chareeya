@@ -1,0 +1,26 @@
+{
+  "bottomRow": 14,
+  "dynamicBindingPathList": [
+    {
+      "key": "text"
+    }
+  ],
+  "dynamicTriggerPathList": [],
+  "fontSize": "PARAGRAPH",
+  "fontStyle": "BOLD",
+  "isLoading": false,
+  "isVisible": true,
+  "leftColumn": 0,
+  "parentColumnSpace": 18,
+  "parentId": "can_ad48341eda",
+  "parentRowSpace": 10,
+  "rightColumn": 15,
+  "text": "{{\"จำนวนรายการ: \" + JSObject1.getDashboardSummary().totalRecords}}",
+  "textAlign": "LEFT",
+  "textColor": "#111827",
+  "topRow": 5,
+  "type": "TEXT_WIDGET",
+  "version": 1,
+  "widgetId": "txt_0e038e9eac",
+  "widgetName": "txtTotalRecords"
+}

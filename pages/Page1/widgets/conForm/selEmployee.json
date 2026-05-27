@@ -1,0 +1,30 @@
+{
+  "bottomRow": 8,
+  "defaultOptionValue": "",
+  "dynamicBindingPathList": [
+    {
+      "key": "options"
+    }
+  ],
+  "dynamicTriggerPathList": [],
+  "isDisabled": false,
+  "isFilterable": true,
+  "isLoading": false,
+  "isRequired": false,
+  "isVisible": true,
+  "label": "เลือกพนักงาน",
+  "leftColumn": 0,
+  "onOptionChange": "",
+  "options": "{{JSObject1.getEmployeeOptions()}}",
+  "parentColumnSpace": 18,
+  "parentId": "can_61824c5844",
+  "parentRowSpace": 10,
+  "placeholderText": "เลือกพนักงาน",
+  "rightColumn": 30,
+  "serverSideFiltering": false,
+  "topRow": 4,
+  "type": "SELECT_WIDGET",
+  "version": 1,
+  "widgetId": "sel_c3ac249d71",
+  "widgetName": "selEmployee"
+}

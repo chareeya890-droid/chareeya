@@ -1,0 +1,42 @@
+{
+  "backgroundColor": "#FFFFFF",
+  "bottomRow": 67,
+  "children": [
+    {
+      "bottomRow": 470,
+      "canExtend": false,
+      "containerStyle": "none",
+      "detachFromLayout": true,
+      "dynamicBindingPathList": [],
+      "dynamicTriggerPathList": [],
+      "isLoading": false,
+      "isVisible": true,
+      "leftColumn": 0,
+      "minHeight": 400,
+      "parentColumnSpace": 1,
+      "parentId": "con_c8efc466d9",
+      "parentRowSpace": 1,
+      "rightColumn": 640,
+      "topRow": 0,
+      "type": "CANVAS_WIDGET",
+      "version": 1,
+      "widgetId": "can_61824c5844",
+      "widgetName": "conFormCanvas"
+    }
+  ],
+  "containerStyle": "card",
+  "dynamicBindingPathList": [],
+  "dynamicTriggerPathList": [],
+  "isLoading": false,
+  "isVisible": true,
+  "leftColumn": 0,
+  "parentColumnSpace": 18,
+  "parentId": "0",
+  "parentRowSpace": 10,
+  "rightColumn": 64,
+  "topRow": 20,
+  "type": "CONTAINER_WIDGET",
+  "version": 1,
+  "widgetId": "con_c8efc466d9",
+  "widgetName": "conForm"
+}

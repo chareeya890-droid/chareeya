@@ -1,0 +1,30 @@
+{
+  "bottomRow": 23,
+  "defaultOptionValue": "",
+  "dynamicBindingPathList": [
+    {
+      "key": "options"
+    }
+  ],
+  "dynamicTriggerPathList": [],
+  "isDisabled": false,
+  "isFilterable": true,
+  "isLoading": false,
+  "isRequired": false,
+  "isVisible": true,
+  "label": "อำเภอ",
+  "leftColumn": 21,
+  "onOptionChange": "",
+  "options": "{{JSObject1.getDistrictOptions(selProvince.selectedOptionValue)}}",
+  "parentColumnSpace": 18,
+  "parentId": "can_61824c5844",
+  "parentRowSpace": 10,
+  "placeholderText": "อำเภอ",
+  "rightColumn": 40,
+  "serverSideFiltering": false,
+  "topRow": 19,
+  "type": "SELECT_WIDGET",
+  "version": 1,
+  "widgetId": "sel_c29dccb20f",
+  "widgetName": "selDistrict"
+}

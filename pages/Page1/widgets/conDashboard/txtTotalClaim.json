@@ -1,0 +1,26 @@
+{
+  "bottomRow": 14,
+  "dynamicBindingPathList": [
+    {
+      "key": "text"
+    }
+  ],
+  "dynamicTriggerPathList": [],
+  "fontSize": "PARAGRAPH",
+  "fontStyle": "BOLD",
+  "isLoading": false,
+  "isVisible": true,
+  "leftColumn": 16,
+  "parentColumnSpace": 18,
+  "parentId": "can_ad48341eda",
+  "parentRowSpace": 10,
+  "rightColumn": 32,
+  "text": "{{\"ยอดเบิกรวม: \" + JSObject1.getDashboardSummary().totalClaim + \" บาท\"}}",
+  "textAlign": "LEFT",
+  "textColor": "#111827",
+  "topRow": 5,
+  "type": "TEXT_WIDGET",
+  "version": 1,
+  "widgetId": "txt_c2c7b001e8",
+  "widgetName": "txtTotalClaim"
+}

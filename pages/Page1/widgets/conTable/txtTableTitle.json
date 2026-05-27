@@ -1,0 +1,22 @@
+{
+  "bottomRow": 3,
+  "dynamicBindingPathList": [],
+  "dynamicTriggerPathList": [],
+  "fontSize": "HEADING",
+  "fontStyle": "BOLD",
+  "isLoading": false,
+  "isVisible": true,
+  "leftColumn": 0,
+  "parentColumnSpace": 18,
+  "parentId": "can_6a90a7d8a2",
+  "parentRowSpace": 10,
+  "rightColumn": 40,
+  "text": "รายการบันทึกเบิกจ่ายทั้งหมด",
+  "textAlign": "LEFT",
+  "textColor": "#111827",
+  "topRow": 0,
+  "type": "TEXT_WIDGET",
+  "version": 1,
+  "widgetId": "txt_f428cdcc76",
+  "widgetName": "txtTableTitle"
+}

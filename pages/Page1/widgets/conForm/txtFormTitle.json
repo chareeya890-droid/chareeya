@@ -1,0 +1,22 @@
+{
+  "bottomRow": 3,
+  "dynamicBindingPathList": [],
+  "dynamicTriggerPathList": [],
+  "fontSize": "HEADING",
+  "fontStyle": "BOLD",
+  "isLoading": false,
+  "isVisible": true,
+  "leftColumn": 0,
+  "parentColumnSpace": 18,
+  "parentId": "can_61824c5844",
+  "parentRowSpace": 10,
+  "rightColumn": 40,
+  "text": "ฟอร์มเบิกค่าน้ำมัน",
+  "textAlign": "LEFT",
+  "textColor": "#111827",
+  "topRow": 0,
+  "type": "TEXT_WIDGET",
+  "version": 1,
+  "widgetId": "txt_1c8a2d557c",
+  "widgetName": "txtFormTitle"
+}

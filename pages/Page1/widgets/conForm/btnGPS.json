@@ -1,0 +1,27 @@
+{
+  "bottomRow": 40,
+  "buttonStyle": "SECONDARY_BUTTON",
+  "dynamicBindingPathList": [],
+  "dynamicTriggerPathList": [
+    {
+      "key": "onClick"
+    }
+  ],
+  "isDefaultClickDisabled": true,
+  "isDisabled": false,
+  "isLoading": false,
+  "isVisible": true,
+  "leftColumn": 31,
+  "onClick": "{{JSObject1.getCurrentGPS()}}",
+  "parentColumnSpace": 18,
+  "parentId": "can_61824c5844",
+  "parentRowSpace": 10,
+  "recaptchaV2": false,
+  "rightColumn": 45,
+  "text": "ดึงพิกัด GPS",
+  "topRow": 35,
+  "type": "BUTTON_WIDGET",
+  "version": 1,
+  "widgetId": "btn_3a04083317",
+  "widgetName": "btnGPS"
+}

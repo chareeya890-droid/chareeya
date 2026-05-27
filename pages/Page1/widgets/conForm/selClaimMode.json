@@ -1,0 +1,30 @@
+{
+  "bottomRow": 33,
+  "defaultOptionValue": "per_km",
+  "dynamicBindingPathList": [
+    {
+      "key": "options"
+    }
+  ],
+  "dynamicTriggerPathList": [],
+  "isDisabled": false,
+  "isFilterable": true,
+  "isLoading": false,
+  "isRequired": false,
+  "isVisible": true,
+  "label": "ประเภทการเบิก",
+  "leftColumn": 21,
+  "onOptionChange": "",
+  "options": "{{[{ label: \"เบิกตามค่าน้ำมันจริง\", value: \"fuel_actual\" },{ label: \"เบิกเหมาจ่ายต่อกิโลเมตร\", value: \"per_km\" },{ label: \"เบิกทั้งค่าน้ำมัน + ค่าเดินทาง\", value: \"both\" }]}}",
+  "parentColumnSpace": 18,
+  "parentId": "can_61824c5844",
+  "parentRowSpace": 10,
+  "placeholderText": "ประเภทการเบิก",
+  "rightColumn": 60,
+  "serverSideFiltering": false,
+  "topRow": 29,
+  "type": "SELECT_WIDGET",
+  "version": 1,
+  "widgetId": "sel_8f3f7f0802",
+  "widgetName": "selClaimMode"
+}

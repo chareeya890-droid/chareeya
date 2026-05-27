@@ -1,0 +1,26 @@
+{
+  "bottomRow": 8,
+  "dynamicBindingPathList": [
+    {
+      "key": "text"
+    }
+  ],
+  "dynamicTriggerPathList": [],
+  "fontSize": "PARAGRAPH",
+  "fontStyle": "BOLD",
+  "isLoading": false,
+  "isVisible": true,
+  "leftColumn": 0,
+  "parentColumnSpace": 18,
+  "parentId": "can_2a935b8361",
+  "parentRowSpace": 10,
+  "rightColumn": 60,
+  "text": "{{\"ลิตรที่ใช้: \" + JSObject1.calculateFuelClaim(inpDistanceKm.text, inpFuelPrice.text, inpKmPerLiter.text, inpRatePerKm.text, selClaimMode.selectedOptionValue).litersUsed + \" ลิตร\"}}",
+  "textAlign": "LEFT",
+  "textColor": "#111827",
+  "topRow": 4,
+  "type": "TEXT_WIDGET",
+  "version": 1,
+  "widgetId": "txt_1096bb9bdf",
+  "widgetName": "txtLiters"
+}

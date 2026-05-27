@@ -1,0 +1,24 @@
+{
+  "gitSyncId": "6a17210699fe2a3008dc03da_324b1d6b-38d4-4ec5-8d07-11ec11b2e67f",
+  "id": "Page1_JSObject1",
+  "unpublishedCollection": {
+    "name": "JSObject1",
+    "pageId": "Page1",
+    "pluginId": "js-plugin",
+    "pluginType": "JS",
+    "variables": [
+      {
+        "name": "config",
+        "value": "{\n  defaultFuelPrice: 38,\n  defaultKmPerLiter: 12,\n  defaultRatePerKm: 4,\n  statusPending: \"รออนุมัติ\",\n  statusApproved: \"อนุมัติแล้ว\",\n  statusPaid: \"จ่ายเงินแล้ว\"\n}"
+      },
+      {
+        "name": "employees",
+        "value": "[{\n  id: \"EMP001\",\n  name: \"สมชาย ใจดี\",\n  department: \"Site Engineer\"\n}, {\n  id: \"EMP002\",\n  name: \"ศิริพร แสงทอง\",\n  department: \"Marketing\"\n}, {\n  id: \"EMP003\",\n  name: \"พนักงานตัวอย่าง\",\n  department: \"Office\"\n}]"
+      },
+      {
+        "name": "addressMaster",
+        "value": "[{\n  province: \"นครปฐม\",\n  district: \"เมืองนครปฐม\",\n  subdistrict: \"พระปฐมเจดีย์\",\n  zipcode: \"73000\"\n}, {\n  province: \"ราชบุรี\",\n  district: \"โพธาราม\",\n  subdistrict: \"คลองตาคต\",\n  zipcode: \"70120\"\n}, {\n  province: \"กาญจนบุรี\",\n  district: \"เมืองกาญจนบุรี\",\n  subdistrict: \"หนองบัว\",\n  zipcode: \"71190\"\n}, {\n  province: \"กรุงเทพมหานคร\",\n  district: \"บางแค\",\n  subdistrict: \"บางแค\",\n  zipcode: \"10160\"\n}]"
+      }
+    ]
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "bottomRow": 8,
+  "dateFormat": "YYYY-MM-DD",
+  "defaultDate": "{{new Date()}}",
+  "dynamicBindingPathList": [
+    {
+      "key": "defaultDate"
+    }
+  ],
+  "dynamicTriggerPathList": [],
+  "isDisabled": false,
+  "isLoading": false,
+  "isRequired": false,
+  "isVisible": true,
+  "label": "วันที่เบิก",
+  "leftColumn": 31,
+  "parentColumnSpace": 18,
+  "parentId": "can_61824c5844",
+  "parentRowSpace": 10,
+  "rightColumn": 60,
+  "topRow": 4,
+  "type": "DATE_PICKER_WIDGET2",
+  "version": 2,
+  "widgetId": "dt_e00c9c6d51",
+  "widgetName": "dpClaimDate"
+}
